@@ -1,0 +1,12 @@
+{
+  "extName":        { "message": "Nexus Dark Mode Toggle" },
+  "extShortName":   { "message": "Nexus Toggle" },
+  "extDescription": { "message": "ワンクリックでウェブサイトをダークモード、ライトモード、システムテーマに切り替えます。" },
+  "modeDark":       { "message": "ダークモード" },
+  "modeLight":      { "message": "ライトモード" },
+  "modeSystem":     { "message": "システムモード" },
+  "optionsTitle":   { "message": "サイクルに含めるモードを選択：" },
+  "optionsError":   { "message": "設定が保存されませんでした：少なくとも 2 つの値が必要です。" },
+  "menuSettings":   { "message": "設定" },
+  "reviewPrompt":   { "message": "気に入りましたか？⭐ AMO で評価する" }
+}

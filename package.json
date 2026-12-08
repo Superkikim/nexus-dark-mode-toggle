@@ -1,0 +1,15 @@
+{
+  "name": "nexus-dark-mode-toggle",
+  "private": true,
+  "description": "Dev tooling for the Nexus Dark Mode Toggle Firefox extension",
+  "scripts": {
+    "lint": "eslint src",
+    "lint:ext": "web-ext lint --source-dir src",
+    "lint:all": "npm run lint && npm run lint:ext",
+    "build": "web-ext build --source-dir src --artifacts-dir local_resources/web-ext-artifacts --overwrite-dest"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "web-ext": "^8.0.0"
+  }
+}

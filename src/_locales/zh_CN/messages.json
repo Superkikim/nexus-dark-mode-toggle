@@ -1,0 +1,12 @@
+{
+  "extName":        { "message": "Nexus Dark Mode Toggle" },
+  "extShortName":   { "message": "Nexus Toggle" },
+  "extDescription": { "message": "一键将网站切换为深色模式、浅色模式或系统主题。" },
+  "modeDark":       { "message": "深色模式" },
+  "modeLight":      { "message": "浅色模式" },
+  "modeSystem":     { "message": "系统模式" },
+  "optionsTitle":   { "message": "选择循环中包含的模式：" },
+  "optionsError":   { "message": "设置未保存：至少需要 2 个值。" },
+  "menuSettings":   { "message": "设置" },
+  "reviewPrompt":   { "message": "觉得不错？⭐ 在 AMO 上评分" }
+}

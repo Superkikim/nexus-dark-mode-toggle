@@ -1,0 +1,12 @@
+{
+  "extName":        { "message": "Nexus Dark Mode Toggle" },
+  "extShortName":   { "message": "Nexus Toggle" },
+  "extDescription": { "message": "Переключайте сайты между тёмной, светлой и системной темой одним щелчком." },
+  "modeDark":       { "message": "Тёмный режим" },
+  "modeLight":      { "message": "Светлый режим" },
+  "modeSystem":     { "message": "Системный режим" },
+  "optionsTitle":   { "message": "Выберите режимы для цикла:" },
+  "optionsError":   { "message": "Настройки не сохранены: нужно не менее 2 значений." },
+  "menuSettings":   { "message": "Настройки" },
+  "reviewPrompt":   { "message": "Нравится расширение? ⭐ Оцените на AMO" }
+}

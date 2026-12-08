@@ -1,0 +1,12 @@
+{
+  "extName":        { "message": "Nexus Dark Mode Toggle" },
+  "extShortName":   { "message": "Nexus Toggle" },
+  "extDescription": { "message": "بدّل مواقع الويب بين الوضع الداكن والوضع الفاتح وسمة النظام بنقرة واحدة." },
+  "modeDark":       { "message": "الوضع الداكن" },
+  "modeLight":      { "message": "الوضع الفاتح" },
+  "modeSystem":     { "message": "وضع النظام" },
+  "optionsTitle":   { "message": "اختر الأوضاع المضمنة في الدورة:" },
+  "optionsError":   { "message": "لم يتم حفظ الإعدادات: يلزم توفر قيمتين على الأقل." },
+  "menuSettings":   { "message": "الإعدادات" },
+  "reviewPrompt":   { "message": "هل تستمتع به؟ ⭐ قيّمه على AMO" }
+}

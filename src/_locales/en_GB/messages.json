@@ -1,0 +1,12 @@
+{
+  "extName":        { "message": "Nexus Dark Mode Toggle" },
+  "extShortName":   { "message": "Nexus Toggle" },
+  "extDescription": { "message": "Switch websites between dark mode, light mode and system theme in one click." },
+  "modeDark":       { "message": "Dark mode" },
+  "modeLight":      { "message": "Light mode" },
+  "modeSystem":     { "message": "System mode" },
+  "optionsTitle":   { "message": "Choose which modes to cycle:" },
+  "optionsError":   { "message": "Settings not saved: at least 2 values are needed to cycle." },
+  "menuSettings":   { "message": "Settings" },
+  "reviewPrompt":   { "message": "Enjoying this? ⭐ Rate it on AMO" }
+}

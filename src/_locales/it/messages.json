@@ -1,0 +1,12 @@
+{
+  "extName":        { "message": "Nexus Dark Mode Toggle" },
+  "extShortName":   { "message": "Nexus Toggle" },
+  "extDescription": { "message": "Passa i siti web tra modalità scura, modalità chiara e tema di sistema con un clic." },
+  "modeDark":       { "message": "Modalità scura" },
+  "modeLight":      { "message": "Modalità chiara" },
+  "modeSystem":     { "message": "Modalità sistema" },
+  "optionsTitle":   { "message": "Scegli le modalità del ciclo:" },
+  "optionsError":   { "message": "Impostazioni non salvate: sono necessari almeno 2 valori." },
+  "menuSettings":   { "message": "Impostazioni" },
+  "reviewPrompt":   { "message": "Ti piace? ⭐ Lascia una recensione su AMO" }
+}

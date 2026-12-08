@@ -1,0 +1,12 @@
+{
+  "extName":        { "message": "Nexus Dark Mode Toggle" },
+  "extShortName":   { "message": "Nexus Toggle" },
+  "extDescription": { "message": "Basculez les sites web entre mode sombre, mode clair et thème système en un clic." },
+  "modeDark":       { "message": "Mode sombre" },
+  "modeLight":      { "message": "Mode clair" },
+  "modeSystem":     { "message": "Mode système" },
+  "optionsTitle":   { "message": "Choisissez les modes dans le cycle :" },
+  "optionsError":   { "message": "Paramètres non enregistrés : il faut au moins 2 valeurs pour le cycle." },
+  "menuSettings":   { "message": "Paramètres" },
+  "reviewPrompt":   { "message": "Vous aimez cette extension ? ⭐ Notez-la sur AMO" }
+}

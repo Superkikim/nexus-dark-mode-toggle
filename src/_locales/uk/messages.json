@@ -1,0 +1,12 @@
+{
+  "extName":        { "message": "Nexus Dark Mode Toggle" },
+  "extShortName":   { "message": "Nexus Toggle" },
+  "extDescription": { "message": "Перемикайте сайти між темною, світлою та системною темою одним клацанням." },
+  "modeDark":       { "message": "Темний режим" },
+  "modeLight":      { "message": "Світлий режим" },
+  "modeSystem":     { "message": "Системний режим" },
+  "optionsTitle":   { "message": "Оберіть режими для циклу:" },
+  "optionsError":   { "message": "Налаштування не збережено: потрібно не менше 2 значень." },
+  "menuSettings":   { "message": "Налаштування" },
+  "reviewPrompt":   { "message": "Подобається? ⭐ Оцініть на AMO" }
+}

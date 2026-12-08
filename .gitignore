@@ -1,0 +1,16 @@
+# Everything local lives here
+local_resources/
+
+# Dependencies and packages
+node_modules/
+*.zip
+*.xpi
+
+# Local working notes and tool settings
+.claude/
+
+# OS and editors
+.DS_Store
+.vscode/
+*.swp
+*.swo

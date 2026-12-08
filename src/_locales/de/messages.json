@@ -1,0 +1,12 @@
+{
+  "extName":        { "message": "Nexus Dark Mode Toggle" },
+  "extShortName":   { "message": "Nexus Toggle" },
+  "extDescription": { "message": "Websites mit einem Klick zwischen Dunkelmodus, Hellmodus und Systemdesign umschalten." },
+  "modeDark":       { "message": "Dunkelmodus" },
+  "modeLight":      { "message": "Hellmodus" },
+  "modeSystem":     { "message": "Systemmodus" },
+  "optionsTitle":   { "message": "Modi für den Zyklus auswählen:" },
+  "optionsError":   { "message": "Einstellungen nicht gespeichert: mindestens 2 Werte erforderlich." },
+  "menuSettings":   { "message": "Einstellungen" },
+  "reviewPrompt":   { "message": "Gefällt die Erweiterung? ⭐ Jetzt auf AMO bewerten" }
+}
