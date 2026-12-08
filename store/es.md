@@ -3,13 +3,13 @@
 ## Name (es)
 
 ```
-Nexus Dark Mode Toggle
+Nexus Dark Mode Toggle – Modo oscuro y claro
 ```
 
 ## Summary
 
 ```
-Cambia los sitios web entre modo oscuro, modo claro y tema del sistema con un clic.
+Modo oscuro o modo claro con un clic: cambia el tema de los sitios web (tema oscuro, modo noche, tema del sistema). No recopila datos.
 ```
 
 ## Description

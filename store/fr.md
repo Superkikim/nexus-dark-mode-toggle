@@ -3,13 +3,13 @@
 ## Name (fr)
 
 ```
-Nexus Dark Mode Toggle
+Nexus Dark Mode Toggle – Mode sombre et clair
 ```
 
 ## Summary
 
 ```
-Basculez les sites web entre mode sombre, mode clair et thème système en un clic.
+Mode sombre ou mode clair en un clic : basculez le thème des sites web (thème sombre, mode nuit, thème système). Aucune donnée collectée.
 ```
 
 ## Description

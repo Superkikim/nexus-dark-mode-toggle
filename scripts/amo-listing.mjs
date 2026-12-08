@@ -6,7 +6,12 @@ import { createHmac, randomUUID } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 
 const API = 'https://addons.mozilla.org/api/v5/addons/addon/yadl-toggle/';
-const LOCALES = { en: 'en-US', fr: 'fr', de: 'de', es: 'es-ES' };
+const LOCALES = {
+	en: 'en-US', 'en-GB': 'en-GB', fr: 'fr', de: 'de', es: 'es-ES', it: 'it',
+	ja: 'ja', ru: 'ru', uk: 'uk', 'zh-CN': 'zh-CN', 'zh-TW': 'zh-TW'
+};
+// Taken from the closed list at /api/v5/addons/tags/
+const TAGS = ['dark mode', 'privacy'];
 const FIELDS = { name: 'Name', summary: 'Summary', description: 'Description' };
 const LIMITS = { name: 50, summary: 250 };
 // AMO still returns this old translation but rejects any change to it.
@@ -86,10 +91,11 @@ if (process.argv.includes('--upload')) {
 	for (const field of Object.keys(FIELDS)) {
 		for (const locale of extraLocales(online[field])) texts[field][locale] = null;
 	}
-	await request(json('PATCH', { ...texts, homepage: { 'en-US': homepage } }));
+	await request(json('PATCH', { ...texts, homepage: { 'en-US': homepage }, tags: TAGS }));
 	console.log(`Listing updated: ${Object.values(LOCALES).join(', ')}`);
 } else {
-	const online = await request();
+	// The query string avoids a cached copy.
+	const online = await request({}, `${API}?_=${Date.now()}`);
 	for (const field of Object.keys(FIELDS)) {
 		console.log(`\n== ${field}`);
 		for (const locale of Object.values(LOCALES)) {
@@ -103,6 +109,7 @@ if (process.argv.includes('--upload')) {
 		}
 	}
 	console.log(`\n== homepage\n  online: ${online.homepage?.url?.['en-US'] || '(none)'}\n  new:    ${homepage}`);
+	console.log(`\n== tags\n  online: ${online.tags.join(', ') || '(none)'}\n  new:    ${TAGS.join(', ')}`);
 	const others = new Set(Object.keys(FIELDS).flatMap(field => extraLocales(online[field])));
 	if (others.size) console.log(`\nTranslations that --send removes: ${[...others].join(', ')}`);
 	console.log('\nNothing was sent. To update the listing: npm run amo -- --send');

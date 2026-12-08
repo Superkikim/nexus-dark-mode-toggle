@@ -3,13 +3,13 @@
 ## Name (en)
 
 ```
-Nexus Dark Mode Toggle
+Nexus Dark Mode Toggle (and Light Mode)
 ```
 
 ## Summary
 
 ```
-Switch websites between dark mode, light mode and system theme in one click.
+Dark mode or light mode in one click: switch websites between dark theme (night mode), light theme and system theme. No data collected.
 ```
 
 ## Description

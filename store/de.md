@@ -3,13 +3,13 @@
 ## Name (de)
 
 ```
-Nexus Dark Mode Toggle
+Nexus Dark Mode Toggle – Dunkelmodus & Hellmodus
 ```
 
 ## Summary
 
 ```
-Websites mit einem Klick zwischen Dunkelmodus, Hellmodus und Systemdesign umschalten.
+Dark Mode oder Hellmodus mit einem Klick: Websites auf dunkles Design (Dunkelmodus), helles Design oder Systemdesign umschalten. Keine Datenerfassung.
 ```
 
 ## Description
