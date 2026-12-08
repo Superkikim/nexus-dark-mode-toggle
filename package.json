@@ -6,7 +6,8 @@
     "lint": "eslint src",
     "lint:ext": "web-ext lint --source-dir src",
     "lint:all": "npm run lint && npm run lint:ext",
-    "build": "web-ext build --source-dir src --artifacts-dir local_resources/web-ext-artifacts --overwrite-dest"
+    "build": "web-ext build --source-dir src --artifacts-dir local_resources/web-ext-artifacts --overwrite-dest",
+    "amo": "node scripts/amo-listing.mjs"
   },
   "devDependencies": {
     "eslint": "^9.0.0",

@@ -5,7 +5,7 @@
   "short_name": "__MSG_extShortName__",
   "version": "1.3.1",
   "author": "Superkikim",
-  "homepage_url": "https://github.com/superkikim/nexus-dark-mode-toggle",
+  "homepage_url": "https://nexus-prod.dev/nexus-dark-mode-toggle/",
   "description": "__MSG_extDescription__",
   "icons": {
     "48": "icons/icon_48x48.png",
