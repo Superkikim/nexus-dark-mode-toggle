@@ -9,6 +9,8 @@ const API = 'https://addons.mozilla.org/api/v5/addons/addon/yadl-toggle/';
 const LOCALES = { en: 'en-US', fr: 'fr', de: 'de', es: 'es-ES' };
 const FIELDS = { name: 'Name', summary: 'Summary', description: 'Description' };
 const LIMITS = { name: 50, summary: 250 };
+// AMO still returns this old translation but rejects any change to it.
+const READ_ONLY = ['ar'];
 const root = new URL('../', import.meta.url);
 const read = path => readFileSync(new URL(path, root), 'utf8');
 
@@ -51,7 +53,7 @@ const json = (method, body) => ({ method, headers: { ...auth(), 'Content-Type': 
 
 // Translations online that store/ does not provide.
 const extraLocales = translations => Object.keys(translations || {})
-	.filter(l => !l.startsWith('_') && !Object.values(LOCALES).includes(l));
+	.filter(l => !l.startsWith('_') && !Object.values(LOCALES).includes(l) && !READ_ONLY.includes(l));
 
 async function upload() {
 	const zip = `local_resources/web-ext-artifacts/nexus_dark_mode_toggle-${manifest.version}.zip`;
